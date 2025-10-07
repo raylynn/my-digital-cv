@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ryan — Digital CV</title>
+  <style>
+    :root{--accent:#0066ff;--muted:#6b7280;--card:#ffffff;--bg:#0f172a;}
+    html,body{height:100%;margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+    body{background:linear-gradient(180deg,#07102a 0%, #071328 60%), var(--bg); color:#e6eef8; -webkit-font-smoothing:antialiased; padding:24px;}
+    .container{max-width:900px;margin:24px auto;display:grid;grid-template-columns:1fr 320px;gap:24px;}
+    .card{background:rgba(255,255,255,0.03);border-radius:14px;padding:20px;box-shadow:0 10px 30px rgba(2,6,23,0.6);}
+    header h1{margin:0;font-size:28px;letter-spacing:-0.5px;}
+    header p.role{color:var(--accent);margin:6px 0 12px;font-weight:600;}
+    .muted{color:var(--muted);font-size:14px;}
+    .skills {display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:999px;font-size:13px}
+    .section-title{font-weight:700;margin:12px 0 8px;color:#dbeafe}
+    .experience-item{
+      margin-bottom:12px;
+      padding-bottom:8px;
+      border-bottom:1px dashed rgba(255,255,255,0.03);
+    }
+    .project{margin-bottom:10px}
+    aside .card {position:sticky;top:24px}
+    .contact a{color:#cfe8ff;text-decoration:none}
+    .buttons{display:flex;gap:8px;margin-top:12px}
+    .btn{padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#00bcd4);color:#021029;text-decoration:none;font-weight:700}
+    @media (max-width:900px){.container{grid-template-columns:1fr;} aside .card{position:static;}}
+    /* print-friendly */
+    @media print{body{background:white;color:black} .container{max-width:100%} .btn{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <main class="card">
+      <header>
+        <h1>Ryan</h1>
+        <p class="role">Frontend Developer & Trader</p>
+        <p class="muted">South Africa • <a href="mailto:your.email@example.com" class="muted contact-link">your.email@example.com</a> • +27 700 000 000</p>
+      </header>
+
+      <section>
+        <p class="section-title">About</p>
+        <p>Creative frontend developer with a passion for trading, SEO, and building fast, accessible web apps. Skilled in HTML, CSS, JavaScript and Python. Experienced with MetaTrader scripts, Pydroid workflows and API integrations. Looking to build digital products that blend trading and web technologies.</p>
+      </section>
+
+      <section>
+        <p class="section-title">Skills</p>
+        <div class="skills"><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">React</span><span class="skill">Python</span><span class="skill">SEO</span><span class="skill">MetaTrader 5</span><span class="skill">API design</span><span class="skill">Pydroid</span></div>
+      </section>
+
+      <section>
+        <p class="section-title">Experience</p>
+        <div class="experience-item"><strong>Freelance Frontend Developer</strong> — <span class="muted">Self-employed • 2024 — Present</span><ul><li>Built responsive landing pages and small web apps using React and Tailwind.</li><li>Integrated simple REST APIs and payment flows for early-stage projects.</li></ul></div><div class="experience-item"><strong>Trading Research & Automation</strong> — <span class="muted">Personal Projects • 2023 — Present</span><ul><li>Developed Python scripts for market monitoring and backtesting on Binance and MetaTrader.</li><li>Built dashboards and alerts for tracking BTC and other assets.</li></ul></div>
+      </section>
+
+      <section>
+        <p class="section-title">Projects</p>
+        <div class="project"><strong>AZBermud (Auto-Digital Marketing)</strong><div class="muted">Concept and early design for an automated digital marketing tool.</div></div><div class="project"><strong>Pydroid Live Trading Script</strong><div class="muted">Mobile-friendly Python scripts to monitor and signal trading opportunities.</div></div>
+      </section>
+
+      <section>
+        <p class="section-title">Education</p>
+        <div class="project"><strong>Self-paced learning</strong> — <span class="muted">Web Development & Trading • 2022 — Present</span></div>
+      </section>
+    </main>
+
+    <aside>
+      <div class="card">
+        <p class="section-title">Contact</p>
+        <p class="muted">Email</p>
+        <p><a class="contact" href="mailto:your.email@example.com">your.email@example.com</a></p>
+        <p class="muted">Website</p>
+        <p><a class="contact" href="https://your-portfolio.example.com" target="_blank">https://your-portfolio.example.com</a></p>
+        <p class="muted">Social</p>
+        <p class="muted"><a class="contact" href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a> | <a class="contact" href="https://github.com/yourusername" target="_blank">GitHub</a> | <a class="contact" href="https://twitter.com/yourhandle" target="_blank">Twitter</a></p>
+
+        <div class="buttons">
+          <a class="btn" href="mailto:your.email@example.com?subject=Intro">Email me</a>
+          <a class="btn" href="https://your-portfolio.example.com" target="_blank">Portfolio</a>
+        </div>
+
+        <hr style="margin:12px 0;border:none;border-top:1px dashed rgba(255,255,255,0.04)" />
+        <p class="muted" style="font-size:13px">Tip: open this file in a browser and choose Print → Save as PDF (for a printable CV).</p>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
